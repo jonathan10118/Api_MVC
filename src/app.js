@@ -3,6 +3,7 @@ const app = express();
 const sequelize = require('..config/database');
 const userRoutes = require('./routes/userRoutes');
 
+
 //middlewares
 app.use(express.json());
 
